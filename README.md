@@ -17,8 +17,7 @@ every issue is.
 
 ## Development
 
-Install [Task](https://taskfile.dev), pnpm (the version in `packageManager` in
-`package.json`), and Node (the version in `.node-version`). Then:
+Install [Task](https://taskfile.dev), pnpm (the version in `packageManager` in `package.json`), and Node (the version in `.node-version`). Manifold supports Node 24.11 or later in the 24.x series and Node 26 or later. Then run the setup and checks.
 
 ```sh
 task install
