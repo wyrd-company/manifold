@@ -3,7 +3,7 @@ packages:
 
 # One exact version per shared tool, referenced as `catalog:` by every package.
 catalog:
-  "@types/node": 26.6.11
+  "@types/node": 24.19.4
   bun: 1.4.5
   typescript: 6.0.3
   vite-plus: 0.3.3

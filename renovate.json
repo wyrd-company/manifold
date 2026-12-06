@@ -15,6 +15,11 @@
       "enabled": false
     },
     {
+      "description": "Keep Node type definitions on the minimum supported runtime major",
+      "matchPackageNames": ["@types/node"],
+      "allowedVersions": "<25"
+    },
+    {
       "matchPackageNames": ["typescript"],
       "allowedVersions": "<7"
     }

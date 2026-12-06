@@ -13,9 +13,18 @@ concurrency:
 
 jobs:
   check:
-    name: Check
+    name: ${{ matrix.name }}
     runs-on: ubuntu-26.04
     timeout-minutes: 15
+    strategy:
+      fail-fast: false
+      matrix:
+        include:
+          - name: Check
+            version-file: .node-version
+          - name: Check (minimum Node)
+            # Keep this version in sync with engines.node in package.json.
+            version: 24.11.0
     steps:
       - name: Checkout
         uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
@@ -29,7 +38,8 @@ jobs:
       - name: Setup Node
         uses: actions/setup-node@8fccf151e3ba8038c300f83b40c8fd1e94f9c5ce # v7.2.0
         with:
-          node-version-file: .node-version
+          node-version-file: ${{ matrix.version-file }}
+          node-version: ${{ matrix.version }}
           cache: pnpm
 
       - name: Setup Task
