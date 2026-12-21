@@ -8,5 +8,8 @@ catalog:
   typescript: 6.0.3
   vite-plus: 1.11.1
 
+overrides:
+  "@types/estree": 1.0.9
+
 allowBuilds:
   bun: true

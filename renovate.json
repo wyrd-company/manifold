@@ -20,6 +20,11 @@
       "allowedVersions": "<25"
     },
     {
+      "description": "Skip @types/estree releases without verifiable release notes",
+      "matchPackageNames": ["@types/estree"],
+      "allowedVersions": "<1.0.10 || >1.0.11"
+    },
+    {
       "matchPackageNames": ["typescript"],
       "allowedVersions": "<7"
     }
